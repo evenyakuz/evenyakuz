@@ -1,7 +1,35 @@
 <div align="center">
-
-<img src="coding-v2.png" alt="Pixel art: coding at night" width="720" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1200&color=619BFF&center=true&vCenter=true&width=550&lines=Hi%2C+I%27m+evenyakuz;Welcome+to+my+GitHub;Building+things%2C+one+line+at+a+time" alt="Hi, I'm evenyakuz. Welcome to my GitHub." />
-
+  <img src="coding-v2.png" alt="Pixel art of a developer coding at night" width="720" />
+  <br />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1200&color=619BFF&center=true&vCenter=true&width=550&lines=Hi%2C+I%27m+evenyakuz;Go+backend+developer;Building+things%2C+one+line+at+a+time" alt="Hi, I'm evenyakuz — Go backend developer" />
 </div>
+
+---
+
+### About me
+
+```text
+> Backend developer focused on Go
+> Third-year university student
+> Currently looking for opportunities
+```
+
+### Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=go,docker,kafka,postgres,git,kubernetes&theme=dark" alt="Go, Docker, Kafka, PostgreSQL, Git and Kubernetes" />
+</p>
+
+---
+
+### Contribution activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/evenyakuz/evenyakuz/output/github-snake.svg" alt="Snake animation of GitHub contributions" />
+</p>
+
+---
+
+### Get in touch
+
+[Telegram](https://t.me/evenyakuz) · [Email](mailto:ekuznetsoo@gmail.com)
