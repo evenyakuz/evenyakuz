@@ -8,11 +8,11 @@
 
 ### About me
 
-```text
-> Backend developer focused on Go
-> Third-year university student
-> Currently looking for opportunities
-```
+#### Go backend developer and third-year university student
+#### Building backend projects and growing my engineering skills
+#### Interested in APIs, databases, and distributed systems
+#### Currently exploring Go, PostgreSQL, Docker, Kafka, and Kubernetes
+#### Open to internship and junior backend opportunities
 
 ### Tech stack
 
