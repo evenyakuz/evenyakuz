@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="coding-v2.png" alt="Pixel art of a developer coding at night" width="720" />
+  <img src="coding-v3.png" alt="Pixel art of a developer coding at night" width="720" />
   <br />
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1200&color=619BFF&center=true&vCenter=true&width=550&lines=Hi%2C+I%27m+evenyakuz;Go+backend+developer;Building+things%2C+one+line+at+a+time" alt="Hi, I'm evenyakuz — Go backend developer" />
 </div>
