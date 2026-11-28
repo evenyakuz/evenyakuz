@@ -20,6 +20,12 @@
   <img src="https://skillicons.dev/icons?i=go,docker,kafka,postgres,git,kubernetes&theme=dark" alt="Go, Docker, Kafka, PostgreSQL, Git and Kubernetes" />
 </p>
 
+<p>
+  <img src="https://img.shields.io/badge/REST%20API-061329?style=for-the-badge&logoColor=619BFF" alt="REST API" />
+  <img src="https://img.shields.io/badge/gRPC-061329?style=for-the-badge&logoColor=619BFF" alt="gRPC" />
+  <img src="https://img.shields.io/badge/Microservices-061329?style=for-the-badge&logoColor=619BFF" alt="Microservices" />
+</p>
+
 ---
 
 ### Contribution activity
