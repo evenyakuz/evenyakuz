@@ -32,4 +32,5 @@
 
 ### Get in touch
 
-[Telegram](https://t.me/evenyakuz) · [Email](mailto:ekuznetsoo@gmail.com)
+<a href="https://t.me/evenyakuz"><img src="https://img.shields.io/badge/Telegram-061329?style=for-the-badge&logo=telegram&logoColor=619BFF" alt="Telegram" /></a>
+<a href="mailto:ekuznetsoo@gmail.com"><img src="https://img.shields.io/badge/Gmail-061329?style=for-the-badge&logo=gmail&logoColor=619BFF" alt="Gmail" /></a>
